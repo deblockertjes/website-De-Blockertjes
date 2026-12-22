@@ -4,5 +4,6 @@ Disallow: /lore/
 Disallow: /strijders/
 Disallow: /vrijgezel-jelle/
 Disallow: /catechese/interne-verslagen/
+Disallow: /assets/animations/
 
 Sitemap: https://deblockertjes.be/sitemap.xml
