@@ -2267,3 +2267,70 @@ p {
   transform: scale(1.15) rotate(-5deg);
 }
 
+/* Homepage two-column hero with animated logo */
+.hero__grid {
+  display: grid;
+  gap: 1.75rem;
+  align-items: center;
+  grid-template-columns: 1fr;
+}
+
+.hero__text {
+  min-width: 0;
+}
+
+.hero__logo-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: min(11.5rem, 52vw);
+  margin: 0 auto;
+  order: -1;
+  cursor: pointer;
+  user-select: none;
+  border-radius: 1.5rem;
+  transition: transform 220ms ease;
+}
+
+.hero__logo-stage:hover {
+  transform: translateY(-3px) scale(1.02);
+}
+
+.hero__logo-stage:focus-visible {
+  outline: 3px solid var(--color-sky);
+  outline-offset: 6px;
+}
+
+.hero-logo {
+  width: 100%;
+  height: auto;
+  display: block;
+  overflow: visible;
+}
+
+.hero-logo .hl-cls-1 { fill: #30b1e6; }
+.hero-logo .hl-cls-2 {
+  fill: #ffefe6;
+  stroke: #f16723;
+  stroke-linejoin: round;
+  stroke-width: 5px;
+}
+.hero-logo .hl-cls-3 { fill: #231f20; }
+.hero-logo .hl-cls-4 { fill: #ffffff; }
+.hero-logo .hl-cls-5 { fill: #e2e2e2; }
+.hero-logo .hl-cls-6 { fill: #f16723; }
+
+@media (min-width: 52rem) {
+  .hero__grid {
+    grid-template-columns: minmax(0, 1.35fr) minmax(210px, 260px);
+    gap: 2.25rem;
+  }
+
+  .hero__logo-stage {
+    order: 0;
+    width: 100%;
+    max-width: 260px;
+  }
+}
+
+
